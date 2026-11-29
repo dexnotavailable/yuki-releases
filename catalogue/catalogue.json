@@ -1,7 +1,7 @@
 {
   "$schema": "./catalogue.schema.json",
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25T12:22:54.347Z",
+  "updatedAt": "2026-11-29T06:36:19.007Z",
   "models": [
     {
       "id": "flash-next",
@@ -2173,6 +2173,39 @@
             "summary": "Free to use, change and share, commercially too. YUKI runs it unchanged as a program of its own; none of it is built into YUKI. Anyone who shares a changed copy, or lets people use a changed copy over a network, has to offer them its source under the same licence. The source of this copy: firecrawl-local 0.1.1 on crates.io (https://static.crates.io/crates/firecrawl-local/firecrawl-local-0.1.1.crate), built unchanged with cargo install firecrawl-local --version 0.1.1 --locked."
           },
           "notes": "Reads the pages web_fetch cannot: sites that refuse a plain download, pages built by JavaScript (with Dex Browser's Chromium, when it is on this PC) and big tables. It runs on this PC only while it is reading, for public pages only, and its cloud is never used. Source: built unchanged from firecrawl-local 0.1.1 on crates.io, https://static.crates.io/crates/firecrawl-local/firecrawl-local-0.1.1.crate (SHA-256 5a0f837d8b3687aab45c6d4ad5c2dddf21849c883501e24145df4c32787be964), with: cargo install firecrawl-local --version 0.1.1 --locked (Rust 1.96.0, MSVC, Windows x64). Project: https://github.com/firecrawl/firecrawl",
+          "runs": {
+            "kinds": []
+          }
+        }
+      ],
+      "models": []
+    },
+    {
+      "needs": "desktop-use",
+      "runtimes": [
+        {
+          "id": "agent-desktop",
+          "title": "Desktop use (agent-desktop)",
+          "runtime": "agent-desktop",
+          "version": "1.3.1",
+          "minTier": "D",
+          "archives": [
+            {
+              "url": "https://github.com/vercel-labs/agent-desktop/releases/download/v1.3.1/agent-desktop-v1.3.1-x86_64-pc-windows-msvc.tar.gz",
+              "sha256": "6ee4b1e078f4e78792e79f16e32e4a78b9919464aa3c55629b7e27ed53a08c13",
+              "size": 1835706
+            }
+          ],
+          "check": "agent-desktop.exe",
+          "diskGb": 0.004,
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache License 2.0 (agent-desktop)",
+            "url": "https://github.com/vercel-labs/agent-desktop/blob/v1.3.1/LICENSE",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping its copyright and licence notice. YUKI runs it unchanged as a program of its own; none of it is built into YUKI."
+          },
+          "notes": "Lets Yuki see and press things in your Windows apps through their controls (Windows UI Automation), never your mouse or keyboard. It runs only while she works in an app, and she asks first in each app until you say otherwise. Vercel's agent-desktop 1.3.1, the release archive as published (SHA-256 checked against the release's own checksums); its program is not signed. Project: https://github.com/vercel-labs/agent-desktop",
           "runs": {
             "kinds": []
           }
