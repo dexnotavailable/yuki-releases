@@ -1,7 +1,7 @@
 {
   "$schema": "./catalogue.schema.json",
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T06:36:19.007Z",
+  "updatedAt": "2026-11-30T22:50:01.027Z",
   "models": [
     {
       "id": "flash-next",
@@ -2212,6 +2212,134 @@
         }
       ],
       "models": []
+    },
+    {
+      "needs": "llama-prism",
+      "runtimes": [
+        {
+          "id": "llama.cpp-prism-cuda",
+          "title": "llama.cpp server for ternary models (CUDA 12)",
+          "runtime": "llama.cpp",
+          "version": "prism-b12232-f702476",
+          "backend": "cuda",
+          "folder": "llama.cpp-prism",
+          "minTier": "D",
+          "minDriver": "551.61",
+          "archives": [
+            {
+              "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12232-f702476/llama-prism-b12232-f702476-bin-win-cuda-12.4-x64.zip",
+              "sha256": "b8fc8ed66a77b946792c03d388df1f935acd292d59c8568468ea38d1f457b499",
+              "size": 345008231
+            },
+            {
+              "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12530/cudart-llama-bin-win-cuda-12.4-x64.zip",
+              "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+              "size": 391443627
+            }
+          ],
+          "check": "llama-server.exe",
+          "diskGb": 2,
+          "licence": {
+            "id": "mit",
+            "name": "MIT",
+            "url": "https://github.com/PrismML-Eng/llama.cpp/blob/prism-b12232-f702476/LICENSE",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the copyright notice. This is PrismML's build of llama.cpp. The CUDA runtime files that come with it are NVIDIA's, under NVIDIA's own redistributable licence."
+          },
+          "notes": "Runs brains stored in ternary weights on your graphics card. It sits in its own folder beside llama.cpp, and only those brains use it. It needs an NVIDIA driver from 2024 or newer.",
+          "runs": {
+            "kinds": [
+              "llm"
+            ],
+            "floor": {
+              "vendors": [
+                "nvidia"
+              ]
+            },
+            "loadDeadlineS": 420,
+            "families": [
+              {
+                "id": "gguf-ternary",
+                "title": "ternary GGUF models",
+                "architectures": [
+                  "qwen35"
+                ],
+                "layouts": [
+                  "dense"
+                ],
+                "files": "the copies YUKI tested on this build",
+                "fileMatch": "^Ternary-Bonsai-2\\.5-27B-Uncensored-PTQ1_0\\.gguf$",
+                "entriesOnly": true
+              }
+            ]
+          }
+        }
+      ],
+      "models": [
+        {
+          "id": "bonsai-2.5-27b-ptq1",
+          "title": "Bonsai 2.5 27B uncensored (PTQ1_0)",
+          "kind": "llm",
+          "roles": [
+            "brain.small"
+          ],
+          "registryId": "bonsai-2.5-27b",
+          "runtime": "llama.cpp",
+          "runtimeId": "llama.cpp-prism-cuda",
+          "architecture": "qwen35",
+          "minTier": "D",
+          "vramGb": 5.8,
+          "ramGb": 2.4,
+          "rank": 12,
+          "shortPrompt": "always",
+          "maxVramGb": 8,
+          "dense": {
+            "layers": 64,
+            "layerBytes": 5426456576,
+            "headBytes": 278138880,
+            "embdBytes": 278118400,
+            "kvBytesPerToken": 34816,
+            "recurrentBytesPerSlot": 156893184,
+            "contextLength": 262144
+          },
+          "tags": [
+            "personal"
+          ],
+          "context": 8192,
+          "sampling": {
+            "temperature": 1,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0
+          },
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is AtomicChat's uncensored build of Ternary Bonsai 2.5 27B by PrismML, itself made from Qwen3.8 27B."
+          },
+          "files": [
+            {
+              "repo": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+              "file": "Ternary-Bonsai-2.5-27B-Uncensored-PTQ1_0.gguf",
+              "revision": "500fdfc33ca0baaa2e59230b8d20a9062ab188fa",
+              "sha256": "f6b5f856c3981ff5ba1db1ce13cdf1ca85f2f701d26ce287e03983b659b681b4",
+              "size": 5993834848,
+              "dest": "Bonsai-2.5-27B-Uncensored/Ternary-Bonsai-2.5-27B-Uncensored-PTQ1_0.gguf"
+            },
+            {
+              "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+              "file": "Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf",
+              "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+              "sha256": "6807ede61d570bb86ba34b756a0fa109edc33668604de867c6ea6d8f1d631903",
+              "size": 629246976,
+              "dest": "Bonsai-2.5-27B-Uncensored/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf"
+            }
+          ],
+          "notes": "A 27B brain for an NVIDIA graphics card with 6 to 8 GB: about 5.8 GB on the card and 8k of context. It can look at pictures. On a 6 GB card that also drives your screen it does not fit."
+        }
+      ]
     }
   ],
   "pipeline": {
