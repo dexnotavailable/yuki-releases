@@ -1,7 +1,7 @@
 {
   "$schema": "./catalogue.schema.json",
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T22:50:01.027Z",
+  "updatedAt": "2026-12-04T13:12:45.222Z",
   "models": [
     {
       "id": "flash-next",
@@ -740,17 +740,180 @@
       },
       "notes": "Runs the 27B brain and the small brain on your graphics card. The build YUKI is tested with; it needs an NVIDIA driver from 2024 or newer.",
       "runs": {
-        "kinds": ["llm"],
+        "kinds": [
+          "llm"
+        ],
         "floor": {
-          "vendors": ["nvidia"]
+          "vendors": [
+            "nvidia"
+          ]
         },
         "loadDeadlineS": 420,
         "families": [
           {
             "id": "gguf",
             "title": "GGUF models",
-            "architectures": ["llama", "llama4", "deci", "falcon", "grok", "gpt2", "gptj", "gptneox", "mpt", "baichuan", "starcoder", "refact", "bert", "modern-bert", "nomic-bert", "nomic-bert-moe", "neo-bert", "jina-bert-v2", "jina-bert-v3", "eurobert", "bloom", "stablelm", "qwen", "qwen2", "qwen2moe", "qwen2vl", "qwen3", "qwen3moe", "qwen3next", "qwen3vl", "qwen3vlmoe", "qwen35", "qwen35moe", "clef", "qwen4exp", "phi2", "phi3", "phimoe", "plamo", "plamo2", "plamo3", "codeshell", "orion", "internlm2", "minicpm", "minicpm3", "gemma", "gemma2", "gemma3", "gemma3n", "gemma4", "gemma4-assistant", "gemma-embedding", "gemma-embedding2", "starcoder2", "mamba", "mamba2", "maple", "jamba", "falcon-h1", "xverse", "command-r", "cohere2", "cohere2moe", "dbrx", "olmo", "olmo2", "olmoe", "muse-glimmer", "openelm", "arctic", "deepseek", "deepseek2", "deepseek2-ocr", "deepseek32", "deepseek4", "chatglm", "glm4", "glm4moe", "glm-dsa", "bitnet", "t5", "t5encoder", "jais", "jais2", "nemotron", "nemotron_h", "nemotron_h_moe", "exaone", "exaone4", "exaone-moe", "rwkv6", "rwkv6qwen2", "rwkv7", "arwkv7", "granite", "granitemoe", "granitehybrid", "graniteswitch", "granite_swa", "chameleon", "wavtokenizer-dec", "plm", "bailingmoe", "bailingmoe2", "bailingmoe3", "dots1", "dots3note", "arcee", "afmoe", "laguna", "ernie4_5", "ernie4_5-moe", "hunyuan-moe", "hunyuan-dense", "hunyuan_vl", "hy_v3", "hy_v4", "smollm3", "gpt-oss", "lfm2", "lfm2moe", "dream", "smallthinker", "llada", "llada-moe", "seed_oss", "grovemoe", "apertus", "minimax-01", "hrm_text", "minimax-m2", "minimax-m3", "cogvlm", "rnd1", "pangu-embedded", "mistral3", "eagle3", "dflash", "mistral4", "paddleocr", "mimo2", "step35", "spark2_5", "llama-embed", "maincoder", "kimi-linear", "kimi-k3", "glm5-next", "talkie", "mellum", "nanbeige", "qwen3tts", "pockettts", "k2-horizon"],
-            "layouts": ["dense", "moe"],
+            "architectures": [
+              "llama",
+              "llama4",
+              "deci",
+              "falcon",
+              "grok",
+              "gpt2",
+              "gptj",
+              "gptneox",
+              "mpt",
+              "baichuan",
+              "starcoder",
+              "refact",
+              "bert",
+              "modern-bert",
+              "nomic-bert",
+              "nomic-bert-moe",
+              "neo-bert",
+              "jina-bert-v2",
+              "jina-bert-v3",
+              "eurobert",
+              "bloom",
+              "stablelm",
+              "qwen",
+              "qwen2",
+              "qwen2moe",
+              "qwen2vl",
+              "qwen3",
+              "qwen3moe",
+              "qwen3next",
+              "qwen3vl",
+              "qwen3vlmoe",
+              "qwen35",
+              "qwen35moe",
+              "clef",
+              "qwen4exp",
+              "phi2",
+              "phi3",
+              "phimoe",
+              "plamo",
+              "plamo2",
+              "plamo3",
+              "codeshell",
+              "orion",
+              "internlm2",
+              "minicpm",
+              "minicpm3",
+              "gemma",
+              "gemma2",
+              "gemma3",
+              "gemma3n",
+              "gemma4",
+              "gemma4-assistant",
+              "gemma-embedding",
+              "gemma-embedding2",
+              "starcoder2",
+              "mamba",
+              "mamba2",
+              "maple",
+              "jamba",
+              "falcon-h1",
+              "xverse",
+              "command-r",
+              "cohere2",
+              "cohere2moe",
+              "dbrx",
+              "olmo",
+              "olmo2",
+              "olmoe",
+              "muse-glimmer",
+              "openelm",
+              "arctic",
+              "deepseek",
+              "deepseek2",
+              "deepseek2-ocr",
+              "deepseek32",
+              "deepseek4",
+              "chatglm",
+              "glm4",
+              "glm4moe",
+              "glm-dsa",
+              "bitnet",
+              "t5",
+              "t5encoder",
+              "jais",
+              "jais2",
+              "nemotron",
+              "nemotron_h",
+              "nemotron_h_moe",
+              "exaone",
+              "exaone4",
+              "exaone-moe",
+              "rwkv6",
+              "rwkv6qwen2",
+              "rwkv7",
+              "arwkv7",
+              "granite",
+              "granitemoe",
+              "granitehybrid",
+              "graniteswitch",
+              "granite_swa",
+              "chameleon",
+              "wavtokenizer-dec",
+              "plm",
+              "bailingmoe",
+              "bailingmoe2",
+              "bailingmoe3",
+              "dots1",
+              "dots3note",
+              "arcee",
+              "afmoe",
+              "laguna",
+              "ernie4_5",
+              "ernie4_5-moe",
+              "hunyuan-moe",
+              "hunyuan-dense",
+              "hunyuan_vl",
+              "hy_v3",
+              "hy_v4",
+              "smollm3",
+              "gpt-oss",
+              "lfm2",
+              "lfm2moe",
+              "dream",
+              "smallthinker",
+              "llada",
+              "llada-moe",
+              "seed_oss",
+              "grovemoe",
+              "apertus",
+              "minimax-01",
+              "hrm_text",
+              "minimax-m2",
+              "minimax-m3",
+              "cogvlm",
+              "rnd1",
+              "pangu-embedded",
+              "mistral3",
+              "eagle3",
+              "dflash",
+              "mistral4",
+              "paddleocr",
+              "mimo2",
+              "step35",
+              "spark2_5",
+              "llama-embed",
+              "maincoder",
+              "kimi-linear",
+              "kimi-k3",
+              "glm5-next",
+              "talkie",
+              "mellum",
+              "nanbeige",
+              "qwen3tts",
+              "pockettts",
+              "k2-horizon"
+            ],
+            "layouts": [
+              "dense",
+              "moe"
+            ],
             "prefer": 10
           }
         ]
@@ -787,10 +950,16 @@
       },
       "notes": "Makes pictures, video and music on your graphics card. YUKI builds its own Python environment for it (PyTorch for CUDA, a few GB), separate from anything else on the PC. That PyTorch is built for CUDA 13, so it needs an NVIDIA driver from the R580 branch (mid-2025) or newer.",
       "runs": {
-        "kinds": ["image", "video", "audio"],
+        "kinds": [
+          "image",
+          "video",
+          "audio"
+        ],
         "entriesOnly": true,
         "floor": {
-          "vendors": ["nvidia"]
+          "vendors": [
+            "nvidia"
+          ]
         }
       }
     },
@@ -826,11 +995,15 @@
       },
       "notes": "Runs the big brain (Flash-Next) across your graphics card and RAM. YUKI runs Strata's own setup for you; that is new on a fresh PC, so if it stops, the smaller brain keeps working and YUKI says what happened. Its engine is built for CUDA 13: NVIDIA driver R580 or newer.",
       "runs": {
-        "kinds": ["llm"],
+        "kinds": [
+          "llm"
+        ],
         "floor": {
           "ramGb": 32,
           "vramGb": 12,
-          "vendors": ["nvidia"]
+          "vendors": [
+            "nvidia"
+          ]
         },
         "loadDeadlineS": 300,
         "modelFirst": true,
@@ -838,8 +1011,12 @@
           {
             "id": "swift",
             "title": "Qwen3.8 Flash-Next (Swift 1.5)",
-            "architectures": ["qwen4exp"],
-            "layouts": ["moe"],
+            "architectures": [
+              "qwen4exp"
+            ],
+            "layouts": [
+              "moe"
+            ],
             "quants": {
               "IQ3_XXS": {
                 "ramGb": 42,
@@ -879,10 +1056,14 @@
       },
       "notes": "The private Python environment for Hina's Qwen3-TTS voice. The voice card installs this before the model weights.",
       "runs": {
-        "kinds": ["voice"],
+        "kinds": [
+          "voice"
+        ],
         "entriesOnly": true,
         "floor": {
-          "vendors": ["nvidia"]
+          "vendors": [
+            "nvidia"
+          ]
         }
       }
     }
@@ -1262,7 +1443,16 @@
             "engine": "strata-dsv41",
             "prefer": 20,
             "engineVersion": "0.1.54",
-            "effort": { "choices": ["none", "low", "medium", "high", "max"], "default": "high" },
+            "effort": {
+              "choices": [
+                "none",
+                "low",
+                "medium",
+                "high",
+                "max"
+              ],
+              "default": "high"
+            },
             "launch": {
               "defaultMode": "Fast",
               "modes": {
@@ -1305,7 +1495,12 @@
                 "threadsFraction": 0.5,
                 "maxThreads": 16,
                 "vramMiB": 6144,
-                "contextMemory": { "floor": 16384, "step": 4096, "ramBytesPerToken": 2800, "vramBytesPerToken": 920 }
+                "contextMemory": {
+                  "floor": 16384,
+                  "step": 4096,
+                  "ramBytesPerToken": 2800,
+                  "vramBytesPerToken": 920
+                }
               },
               "note": "Fast skips low-weight disk experts; its quality cost is unmeasured. Context aims for 256K and shrinks to fit free memory. Sizing budgets 920 bytes per position for compressed device cache and 2800 for saved host state.",
               "vision": {
@@ -2269,7 +2464,19 @@
                 ],
                 "files": "the copies YUKI tested on this build",
                 "fileMatch": "^Ternary-Bonsai-2\\.5-27B-Uncensored-PTQ1_0\\.gguf$",
-                "entriesOnly": true
+                "entriesOnly": true,
+                "effort": {
+                  "choices": [
+                    "none",
+                    "low",
+                    "medium",
+                    "high"
+                  ],
+                  "default": "medium",
+                  "unnamed": [
+                    "medium"
+                  ]
+                }
               }
             ]
           }
@@ -2291,7 +2498,6 @@
           "vramGb": 5.8,
           "ramGb": 2.4,
           "rank": 12,
-          "shortPrompt": "always",
           "maxVramGb": 8,
           "dense": {
             "layers": 64,
@@ -2310,7 +2516,8 @@
             "temperature": 1,
             "top_p": 0.95,
             "top_k": 20,
-            "min_p": 0
+            "min_p": 0.05,
+            "presence_penalty": 0
           },
           "licence": {
             "id": "apache-2.0",
@@ -2340,6 +2547,755 @@
           "notes": "A 27B brain for an NVIDIA graphics card with 6 to 8 GB: about 5.8 GB on the card and 8k of context. It can look at pictures. On a 6 GB card that also drives your screen it does not fit."
         }
       ]
+    },
+    {
+      "needs": "llama-b12977",
+      "runtimes": [
+        {
+          "id": "llama.cpp-cuda",
+          "title": "llama.cpp server (CUDA 12)",
+          "runtime": "llama.cpp",
+          "version": "b12977",
+          "backend": "cuda",
+          "minTier": "D",
+          "minDriver": "551.61",
+          "archives": [
+            {
+              "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-win-cuda-12.4-x64.zip",
+              "sha256": "0a95aeee1a1289fb88b982f40885d9a404a5d924d127c8f8b75e6242a24a9591",
+              "size": 375547503
+            },
+            {
+              "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/cudart-llama-bin-win-cuda-12.4-x64.zip",
+              "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+              "size": 391443627
+            }
+          ],
+          "check": "llama-server.exe",
+          "diskGb": 2,
+          "licence": {
+            "id": "mit",
+            "name": "MIT",
+            "url": "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the copyright notice. The CUDA runtime files that come with it are NVIDIA's, under NVIDIA's own redistributable licence."
+          },
+          "notes": "Runs the local brains on your graphics card, including Qwen4 35B-A3B. It needs an NVIDIA driver from 2024 or newer.",
+          "runs": {
+            "kinds": [
+              "llm"
+            ],
+            "floor": {
+              "vendors": [
+                "nvidia"
+              ]
+            },
+            "loadDeadlineS": 420,
+            "families": [
+              {
+                "id": "gguf",
+                "title": "GGUF models",
+                "architectures": [
+                  "clip",
+                  "llama",
+                  "llama4",
+                  "deci",
+                  "falcon",
+                  "grok",
+                  "gpt2",
+                  "gptj",
+                  "gptneox",
+                  "mpt",
+                  "baichuan",
+                  "starcoder",
+                  "refact",
+                  "bert",
+                  "modern-bert",
+                  "nomic-bert",
+                  "nomic-bert-moe",
+                  "neo-bert",
+                  "jina-bert-v2",
+                  "jina-bert-v3",
+                  "eurobert",
+                  "bloom",
+                  "stablelm",
+                  "qwen",
+                  "qwen2",
+                  "qwen2moe",
+                  "qwen2vl",
+                  "sensenova_u1",
+                  "qwen3",
+                  "flint",
+                  "qwen3moe",
+                  "clover_moe",
+                  "qwen3next",
+                  "qwen3vl",
+                  "qwen3vlmoe",
+                  "qwen35",
+                  "qwen35moe",
+                  "clef",
+                  "clef-omni",
+                  "vllm-decision2",
+                  "qwen4exp",
+                  "phi2",
+                  "phi3",
+                  "phimoe",
+                  "plamo",
+                  "plamo2",
+                  "plamo3",
+                  "codeshell",
+                  "orion",
+                  "internlm2",
+                  "minicpm",
+                  "minicpm3",
+                  "gemma",
+                  "gemma2",
+                  "gemma3",
+                  "gemma3n",
+                  "gemma4",
+                  "gemma4-assistant",
+                  "gemma-embedding",
+                  "gemma-embedding2",
+                  "starcoder2",
+                  "mamba",
+                  "mamba2",
+                  "maple",
+                  "jamba",
+                  "falcon-h1",
+                  "xverse",
+                  "command-r",
+                  "cohere2",
+                  "cohere2moe",
+                  "dbrx",
+                  "olmo",
+                  "olmo2",
+                  "olmoe",
+                  "muse-glimmer",
+                  "muse-spark",
+                  "openelm",
+                  "arctic",
+                  "deepseek",
+                  "deepseek2",
+                  "deepseek2-ocr",
+                  "deepseek32",
+                  "deepseek4",
+                  "deepseek41",
+                  "xing4_0",
+                  "chatglm",
+                  "glm4",
+                  "glm4moe",
+                  "glm-dsa",
+                  "bitnet",
+                  "t5",
+                  "t5encoder",
+                  "jais",
+                  "jais2",
+                  "nemotron",
+                  "nemotron_h",
+                  "nemotron_h_moe",
+                  "metis16",
+                  "exaone",
+                  "exaone4",
+                  "exaone-moe",
+                  "rwkv6",
+                  "rwkv6qwen2",
+                  "rwkv7",
+                  "arwkv7",
+                  "granite",
+                  "granitemoe",
+                  "granitehybrid",
+                  "graniteswitch",
+                  "granite_swa",
+                  "chameleon",
+                  "wavtokenizer-dec",
+                  "plm",
+                  "bailingmoe",
+                  "bailingmoe2",
+                  "bailingmoe3",
+                  "dots1",
+                  "dots3note",
+                  "arcee",
+                  "afmoe",
+                  "minicpm5_moe",
+                  "laguna",
+                  "ernie4_5",
+                  "ernie4_5-moe",
+                  "hunyuan-moe",
+                  "hunyuan-dense",
+                  "hunyuan_vl",
+                  "hy_v3",
+                  "hy_v4",
+                  "hy_v4_flash",
+                  "smollm3",
+                  "gpt-oss",
+                  "lfm2",
+                  "lfm2moe",
+                  "lfm3",
+                  "zaya1",
+                  "dream",
+                  "smallthinker",
+                  "llada",
+                  "llada-moe",
+                  "seed_oss",
+                  "grovemoe",
+                  "apertus",
+                  "minimax-01",
+                  "hrm_text",
+                  "limite",
+                  "minimax-m2",
+                  "minimax-m3",
+                  "cogvlm",
+                  "rnd1",
+                  "pangu-embedded",
+                  "mistral3",
+                  "eagle3",
+                  "dflash",
+                  "mistral4",
+                  "mistral-large4",
+                  "paddleocr",
+                  "mimo2",
+                  "step35",
+                  "spark2_5",
+                  "llama-embed",
+                  "maincoder",
+                  "maion-coder",
+                  "kimi-linear",
+                  "kimi-k3",
+                  "kimi-k31",
+                  "raon1",
+                  "glm5-next",
+                  "talkie",
+                  "mellum",
+                  "nanbeige",
+                  "qwen3tts",
+                  "pockettts",
+                  "moshi",
+                  "zonos3",
+                  "kokoro",
+                  "tiny-voca",
+                  "k2-horizon",
+                  "beam",
+                  "ergo",
+                  "kolibri1",
+                  "ricursive",
+                  "inkling2",
+                  "inkling2_loop",
+                  "domynedge"
+                ],
+                "layouts": [
+                  "dense",
+                  "moe"
+                ],
+                "prefer": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "llama.cpp-cpu",
+          "title": "llama.cpp server (processor)",
+          "runtime": "llama.cpp",
+          "version": "b12977",
+          "backend": "cpu",
+          "minTier": "D",
+          "archives": [
+            {
+              "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-win-cpu-x64.zip",
+              "sha256": "1c61e1b217253870cd32b1f8b066c8d9873776b30a3f26720f33468361dd78f8",
+              "size": 25598865
+            }
+          ],
+          "check": "llama-server.exe",
+          "diskGb": 0.1,
+          "licence": {
+            "id": "mit",
+            "name": "MIT",
+            "url": "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the copyright notice. The OpenMP library that comes with it is the LLVM project's, under Apache 2.0 with LLVM exceptions."
+          },
+          "notes": "Runs a small brain on your processor, for a PC with no NVIDIA graphics card. Slower than a graphics card.",
+          "runs": {
+            "kinds": [
+              "llm"
+            ],
+            "loadDeadlineS": 420,
+            "families": [
+              {
+                "id": "gguf-cpu",
+                "title": "small brains on the processor",
+                "architectures": [
+                  "qwen35",
+                  "gemma4",
+                  "lfm3"
+                ],
+                "layouts": [
+                  "dense"
+                ],
+                "files": "the copies YUKI tested on a processor",
+                "fileMatch": "^(Huihui-NeoHorse-1-4B-abliterated-Q4_K|Huihui-Qwen3\\.5-9B-abliterated\\.i1-Q3_K_M|NVIDIA-Nemotron-3\\.5-Bolt-E4B-Uncensored-AD-Q4_K_M/[^/]*-00001-of-00001|LFM3-1\\.7B-Uncensored-AD-Q4_K_M)\\.gguf$",
+                "entriesOnly": true,
+                "prefer": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "llama.cpp-vulkan",
+          "title": "llama.cpp server (Vulkan)",
+          "runtime": "llama.cpp",
+          "version": "b12977",
+          "backend": "vulkan",
+          "minTier": "D",
+          "archives": [
+            {
+              "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-win-vulkan-x64.zip",
+              "sha256": "7eb25d19b6279242eadcd6bca45a1ffb2660b7de7fe074014ae6e2dc739c511f",
+              "size": 38599391
+            }
+          ],
+          "check": "llama-server.exe",
+          "diskGb": 0.2,
+          "licence": {
+            "id": "mit",
+            "name": "MIT",
+            "url": "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the copyright notice. The OpenMP library that comes with it is the LLVM project's, under Apache 2.0 with LLVM exceptions."
+          },
+          "notes": "Runs the brains on an AMD or Intel graphics card of its own (6 GB or more), for a PC with no NVIDIA card, including Qwen4 35B-A3B. It needs the card's own graphics driver, and thinks on the processor when that driver offers no Vulkan.",
+          "runs": {
+            "kinds": [
+              "llm"
+            ],
+            "floor": {
+              "vendors": [
+                "amd",
+                "intel"
+              ],
+              "vramGb": 6
+            },
+            "loadDeadlineS": 420,
+            "families": [
+              {
+                "id": "gguf-vulkan",
+                "title": "brains on an AMD or Intel card",
+                "architectures": [
+                  "clip",
+                  "llama",
+                  "llama4",
+                  "deci",
+                  "falcon",
+                  "grok",
+                  "gpt2",
+                  "gptj",
+                  "gptneox",
+                  "mpt",
+                  "baichuan",
+                  "starcoder",
+                  "refact",
+                  "bert",
+                  "modern-bert",
+                  "nomic-bert",
+                  "nomic-bert-moe",
+                  "neo-bert",
+                  "jina-bert-v2",
+                  "jina-bert-v3",
+                  "eurobert",
+                  "bloom",
+                  "stablelm",
+                  "qwen",
+                  "qwen2",
+                  "qwen2moe",
+                  "qwen2vl",
+                  "sensenova_u1",
+                  "qwen3",
+                  "flint",
+                  "qwen3moe",
+                  "clover_moe",
+                  "qwen3next",
+                  "qwen3vl",
+                  "qwen3vlmoe",
+                  "qwen35",
+                  "qwen35moe",
+                  "clef",
+                  "clef-omni",
+                  "vllm-decision2",
+                  "qwen4exp",
+                  "phi2",
+                  "phi3",
+                  "phimoe",
+                  "plamo",
+                  "plamo2",
+                  "plamo3",
+                  "codeshell",
+                  "orion",
+                  "internlm2",
+                  "minicpm",
+                  "minicpm3",
+                  "gemma",
+                  "gemma2",
+                  "gemma3",
+                  "gemma3n",
+                  "gemma4",
+                  "gemma4-assistant",
+                  "gemma-embedding",
+                  "gemma-embedding2",
+                  "starcoder2",
+                  "mamba",
+                  "mamba2",
+                  "maple",
+                  "jamba",
+                  "falcon-h1",
+                  "xverse",
+                  "command-r",
+                  "cohere2",
+                  "cohere2moe",
+                  "dbrx",
+                  "olmo",
+                  "olmo2",
+                  "olmoe",
+                  "muse-glimmer",
+                  "muse-spark",
+                  "openelm",
+                  "arctic",
+                  "deepseek",
+                  "deepseek2",
+                  "deepseek2-ocr",
+                  "deepseek32",
+                  "deepseek4",
+                  "deepseek41",
+                  "xing4_0",
+                  "chatglm",
+                  "glm4",
+                  "glm4moe",
+                  "glm-dsa",
+                  "bitnet",
+                  "t5",
+                  "t5encoder",
+                  "jais",
+                  "jais2",
+                  "nemotron",
+                  "nemotron_h",
+                  "nemotron_h_moe",
+                  "metis16",
+                  "exaone",
+                  "exaone4",
+                  "exaone-moe",
+                  "rwkv6",
+                  "rwkv6qwen2",
+                  "rwkv7",
+                  "arwkv7",
+                  "granite",
+                  "granitemoe",
+                  "granitehybrid",
+                  "graniteswitch",
+                  "granite_swa",
+                  "chameleon",
+                  "wavtokenizer-dec",
+                  "plm",
+                  "bailingmoe",
+                  "bailingmoe2",
+                  "bailingmoe3",
+                  "dots1",
+                  "dots3note",
+                  "arcee",
+                  "afmoe",
+                  "minicpm5_moe",
+                  "laguna",
+                  "ernie4_5",
+                  "ernie4_5-moe",
+                  "hunyuan-moe",
+                  "hunyuan-dense",
+                  "hunyuan_vl",
+                  "hy_v3",
+                  "hy_v4",
+                  "hy_v4_flash",
+                  "smollm3",
+                  "gpt-oss",
+                  "lfm2",
+                  "lfm2moe",
+                  "lfm3",
+                  "zaya1",
+                  "dream",
+                  "smallthinker",
+                  "llada",
+                  "llada-moe",
+                  "seed_oss",
+                  "grovemoe",
+                  "apertus",
+                  "minimax-01",
+                  "hrm_text",
+                  "limite",
+                  "minimax-m2",
+                  "minimax-m3",
+                  "cogvlm",
+                  "rnd1",
+                  "pangu-embedded",
+                  "mistral3",
+                  "eagle3",
+                  "dflash",
+                  "mistral4",
+                  "mistral-large4",
+                  "paddleocr",
+                  "mimo2",
+                  "step35",
+                  "spark2_5",
+                  "llama-embed",
+                  "maincoder",
+                  "maion-coder",
+                  "kimi-linear",
+                  "kimi-k3",
+                  "kimi-k31",
+                  "raon1",
+                  "glm5-next",
+                  "talkie",
+                  "mellum",
+                  "nanbeige",
+                  "qwen3tts",
+                  "pockettts",
+                  "moshi",
+                  "zonos3",
+                  "kokoro",
+                  "tiny-voca",
+                  "k2-horizon",
+                  "beam",
+                  "ergo",
+                  "kolibri1",
+                  "ricursive",
+                  "inkling2",
+                  "inkling2_loop",
+                  "domynedge"
+                ],
+                "layouts": [
+                  "dense",
+                  "moe"
+                ],
+                "entriesOnly": true,
+                "prefer": 10
+              }
+            ]
+          }
+        }
+      ],
+      "models": [
+        {
+          "id": "qwen4-35b-a3b-heretic-smx4l",
+          "title": "Qwen4 35B-A3B Heretic (SMX4_L)",
+          "kind": "llm",
+          "roles": [
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-heretic",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 20,
+          "vramMinGb": 6,
+          "ramGb": 17,
+          "rank": 9,
+          "moe": {
+            "layers": 40,
+            "expertBytes": 16013852672,
+            "gpuBytes": 2865353216,
+            "embdBytes": 540344320,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          },
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is synthetic0x's abliterated Heretic build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "Qwen4-35B-A3B-Heretic-SMX4_L.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "e64b68d5dcb8a2a58e189cdfc475fec199c301258f03bdedc6464e3dfc1b1e09",
+              "size": 41191042688,
+              "dest": "Qwen4-35B-A3B-Heretic-SMX4_L/Qwen4-35B-A3B-Heretic-SMX4_L.gguf"
+            },
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "52b5772e3d014de618001015fda403c6ce68738bf244c4ee2f6bee2c2b2ac4d1",
+              "size": 902822464,
+              "dest": "Qwen4-35B-A3B-Heretic-SMX4_L/mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf"
+            }
+          ],
+          "notes": "An abliterated 35B mixture-of-experts brain (3B active on each word) with vision. Its large per-layer lookup table streams from the SSD, so all 40 layers fit on a 24 GB card at 32k context (~19.6 GB VRAM), or split cleanly with RAM on 12 to 20 GB cards."
+        },
+        {
+          "id": "qwen4-35b-a3b-heretic-iq4xs",
+          "title": "Qwen4 35B-A3B Heretic (IQ4_XS)",
+          "kind": "llm",
+          "roles": [
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-heretic",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 20,
+          "vramMinGb": 5.5,
+          "ramGb": 17.5,
+          "rank": 9,
+          "moe": {
+            "layers": 40,
+            "expertBytes": 17112760320,
+            "gpuBytes": 2104193536,
+            "embdBytes": 270172160,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          },
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is synthetic0x's abliterated Heretic build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "Qwen4-35B-A3B-Heretic-IQ4_XS.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "373c2a88aaba35819235feec0d790a98c5eb8502417595c8d75e62908a00e382",
+              "size": 33578446560,
+              "dest": "Qwen4-35B-A3B-Heretic-IQ4_XS/Qwen4-35B-A3B-Heretic-IQ4_XS.gguf"
+            },
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "52b5772e3d014de618001015fda403c6ce68738bf244c4ee2f6bee2c2b2ac4d1",
+              "size": 902822464,
+              "dest": "Qwen4-35B-A3B-Heretic-IQ4_XS/mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf"
+            }
+          ],
+          "notes": "A smaller download of the abliterated 35B mixture-of-experts brain with vision. All 40 layers fit on a 24 GB card at 32k context (~19.9 GB VRAM), and it splits comfortably with RAM on 12 to 20 GB cards with 32 GB of RAM."
+        },
+        {
+          "id": "qwen4-35b-a3b-heretic-iq3m",
+          "title": "Qwen4 35B-A3B Heretic (IQ3_M)",
+          "kind": "llm",
+          "roles": [
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-heretic",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 17,
+          "vramMinGb": 5.5,
+          "ramGb": 14.5,
+          "rank": 9,
+          "moe": {
+            "layers": 40,
+            "expertBytes": 14019461120,
+            "gpuBytes": 1969271296,
+            "embdBytes": 218521600,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          },
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is synthetic0x's abliterated Heretic build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "Qwen4-35B-A3B-Heretic-IQ3_M.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "69c6e67170a5638a01ffb84a4e69c68c02db1015bddc50cc72ef5ed30e3c3768",
+              "size": 27738517216,
+              "dest": "Qwen4-35B-A3B-Heretic-IQ3_M/Qwen4-35B-A3B-Heretic-IQ3_M.gguf"
+            },
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "52b5772e3d014de618001015fda403c6ce68738bf244c4ee2f6bee2c2b2ac4d1",
+              "size": 902822464,
+              "dest": "Qwen4-35B-A3B-Heretic-IQ3_M/mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf"
+            }
+          ],
+          "notes": "A lighter copy of the abliterated 35B mixture-of-experts brain with vision: fits whole on 20 to 24 GB cards (~16.9 GB VRAM), splits comfortably on 12 to 16 GB cards, and squeezes onto 8 GB cards with 16 GB of RAM."
+        },
+        {
+          "id": "qwen4-35b-a3b-uncensored-q4km",
+          "title": "Qwen4 35B-A3B uncensored (Q4_K_M)",
+          "kind": "llm",
+          "roles": [
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-uncensored",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 22.5,
+          "vramMinGb": 5.5,
+          "ramGb": 19.5,
+          "rank": 9,
+          "moe": {
+            "layers": 40,
+            "expertBytes": 19503513600,
+            "gpuBytes": 2127016448,
+            "embdBytes": 286064640,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          },
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is OpenUncensored's uncensored build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+              "file": "Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf",
+              "revision": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+              "sha256": "15de1f950864ffa55ab2dcfe1da06addb69cff87e83538afed2165024d329e05",
+              "size": 36007915296,
+              "dest": "Qwen4-35B-A3B-Uncensored-Q4_K_M/Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf"
+            },
+            {
+              "repo": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-Uncensored-BF16.gguf",
+              "revision": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+              "sha256": "b655d0bee61dd8c7832840d775fc184bf264d606412f1bf19967b5fd2416fead",
+              "size": 902822528,
+              "dest": "Qwen4-35B-A3B-Uncensored-Q4_K_M/mmproj-Qwen4-35B-A3B-Uncensored-BF16.gguf"
+            }
+          ],
+          "notes": "An uncensored Q4_K_M 35B mixture-of-experts brain (3B active on each word) with vision. All 40 layers fit on a 24 GB card at 32k context (~22.2 GB VRAM), or split cleanly with RAM on 12 to 20 GB cards with 32 GB of RAM."
+        }
+      ]
     }
   ],
   "pipeline": {
@@ -2355,9 +3311,14 @@
       "floor": 16384
     },
     "runtimeContext": {
-      "strata": { "aim": 131072, "floor": 32768 }
+      "strata": {
+        "aim": 131072,
+        "floor": 32768
+      }
     },
-    "runtimeFallbacks": { "strata": "llama.cpp" },
+    "runtimeFallbacks": {
+      "strata": "llama.cpp"
+    },
     "strataArchitectures": [],
     "hugeB": 400,
     "speed": {
