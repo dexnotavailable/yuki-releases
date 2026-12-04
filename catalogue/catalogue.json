@@ -1,7 +1,7 @@
 {
   "$schema": "./catalogue.schema.json",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:12:45.222Z",
+  "updatedAt": "2026-12-04T22:16:22.624Z",
   "models": [
     {
       "id": "flash-next",
@@ -3295,6 +3295,238 @@
           ],
           "notes": "An uncensored Q4_K_M 35B mixture-of-experts brain (3B active on each word) with vision. All 40 layers fit on a 24 GB card at 32k context (~22.2 GB VRAM), or split cleanly with RAM on 12 to 20 GB cards with 32 GB of RAM."
         }
+      ]
+    },
+    {
+      "needs": "qwen4-primary",
+      "runtimes": [],
+      "models": [
+        {
+          "id": "qwen4-35b-a3b-heretic-smx4l",
+          "title": "Qwen4 35B-A3B Heretic (SMX4_L)",
+          "kind": "llm",
+          "roles": [
+            "brain",
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-heretic",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 20,
+          "vramMinGb": 6,
+          "ramGb": 17,
+          "rank": 40,
+          "moe": {
+            "layers": 40,
+            "expertBytes": 16013852672,
+            "gpuBytes": 2865353216,
+            "embdBytes": 540344320,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          },
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is synthetic0x's abliterated Heretic build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "Qwen4-35B-A3B-Heretic-SMX4_L.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "e64b68d5dcb8a2a58e189cdfc475fec199c301258f03bdedc6464e3dfc1b1e09",
+              "size": 41191042688,
+              "dest": "Qwen4-35B-A3B-Heretic-SMX4_L/Qwen4-35B-A3B-Heretic-SMX4_L.gguf"
+            },
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "52b5772e3d014de618001015fda403c6ce68738bf244c4ee2f6bee2c2b2ac4d1",
+              "size": 902822464,
+              "dest": "Qwen4-35B-A3B-Heretic-SMX4_L/mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf"
+            }
+          ],
+          "notes": "YUKI's primary local brain: an abliterated 35B mixture-of-experts model (3B active on each word) with vision. Its large per-layer lookup table streams from the SSD, so all 40 layers fit on a 24 GB card at 32k context (~19.6 GB VRAM), or split cleanly with RAM on 12 to 20 GB cards."
+        },
+        {
+          "id": "qwen4-35b-a3b-heretic-iq4xs",
+          "title": "Qwen4 35B-A3B Heretic (IQ4_XS)",
+          "kind": "llm",
+          "roles": [
+            "brain",
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-heretic",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 20,
+          "vramMinGb": 5.5,
+          "ramGb": 17.5,
+          "rank": 38,
+          "moe": {
+            "layers": 40,
+            "expertBytes": 17112760320,
+            "gpuBytes": 2104193536,
+            "embdBytes": 270172160,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          },
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is synthetic0x's abliterated Heretic build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "Qwen4-35B-A3B-Heretic-IQ4_XS.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "373c2a88aaba35819235feec0d790a98c5eb8502417595c8d75e62908a00e382",
+              "size": 33578446560,
+              "dest": "Qwen4-35B-A3B-Heretic-IQ4_XS/Qwen4-35B-A3B-Heretic-IQ4_XS.gguf"
+            },
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "52b5772e3d014de618001015fda403c6ce68738bf244c4ee2f6bee2c2b2ac4d1",
+              "size": 902822464,
+              "dest": "Qwen4-35B-A3B-Heretic-IQ4_XS/mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf"
+            }
+          ],
+          "notes": "A lighter download of YUKI's primary abliterated 35B mixture-of-experts brain with vision. All 40 layers fit on a 24 GB card at 32k context (~19.9 GB VRAM), and it splits comfortably with RAM on 12 to 20 GB cards with 32 GB of RAM."
+        },
+        {
+          "id": "qwen4-35b-a3b-heretic-iq3m",
+          "title": "Qwen4 35B-A3B Heretic (IQ3_M)",
+          "kind": "llm",
+          "roles": [
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-heretic",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 17,
+          "vramMinGb": 5.5,
+          "ramGb": 14.5,
+          "rank": 35,
+          "moe": {
+            "layers": 40,
+            "expertBytes": 14019461120,
+            "gpuBytes": 1969271296,
+            "embdBytes": 218521600,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          },
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is synthetic0x's abliterated Heretic build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "Qwen4-35B-A3B-Heretic-IQ3_M.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "69c6e67170a5638a01ffb84a4e69c68c02db1015bddc50cc72ef5ed30e3c3768",
+              "size": 27738517216,
+              "dest": "Qwen4-35B-A3B-Heretic-IQ3_M/Qwen4-35B-A3B-Heretic-IQ3_M.gguf"
+            },
+            {
+              "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf",
+              "revision": "5bd4734cdc2c3b2f36fda032ee7138e1d7bf42ea",
+              "sha256": "52b5772e3d014de618001015fda403c6ce68738bf244c4ee2f6bee2c2b2ac4d1",
+              "size": 902822464,
+              "dest": "Qwen4-35B-A3B-Heretic-IQ3_M/mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf"
+            }
+          ],
+          "notes": "A lighter copy of the abliterated 35B mixture-of-experts brain with vision: fits whole on 20 to 24 GB cards (~16.9 GB VRAM), splits comfortably on 12 to 16 GB cards (including 16 GB RAM PCs), and squeezes onto 8 GB cards with 16 GB of RAM."
+        },
+        {
+          "id": "qwen4-35b-a3b-uncensored-q4km",
+          "title": "Qwen4 35B-A3B uncensored (Q4_K_M)",
+          "kind": "llm",
+          "roles": [
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-uncensored",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 22.5,
+          "vramMinGb": 5.5,
+          "ramGb": 19.5,
+          "rank": 37,
+          "moe": {
+            "layers": 40,
+            "expertBytes": 19503513600,
+            "gpuBytes": 2127016448,
+            "embdBytes": 286064640,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          },
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is OpenUncensored's uncensored build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+              "file": "Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf",
+              "revision": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+              "sha256": "15de1f950864ffa55ab2dcfe1da06addb69cff87e83538afed2165024d329e05",
+              "size": 36007915296,
+              "dest": "Qwen4-35B-A3B-Uncensored-Q4_K_M/Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf"
+            },
+            {
+              "repo": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-Uncensored-BF16.gguf",
+              "revision": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+              "sha256": "b655d0bee61dd8c7832840d775fc184bf264d606412f1bf19967b5fd2416fead",
+              "size": 902822528,
+              "dest": "Qwen4-35B-A3B-Uncensored-Q4_K_M/mmproj-Qwen4-35B-A3B-Uncensored-BF16.gguf"
+            }
+          ],
+          "notes": "OpenUncensored's Q4_K_M build of the 35B mixture-of-experts brain (3B active on each word) with vision. All 40 layers fit on a 24 GB card at 32k context (~22.2 GB VRAM), or split cleanly with RAM on 12 to 20 GB cards with 32 GB of RAM."
+        }
+      ],
+      "retire": [
+        "flash-next",
+        "qwen3.8-27b-q4km",
+        "qwen3.8-27b-q3k",
+        "huihui-qwen3-30b-a3b-q4km",
+        "huihui-qwen3-30b-a3b-iq3xxs",
+        "huihui-qwen3-30b-a3b-q3ks"
       ]
     }
   ],
