@@ -1,7 +1,7 @@
 {
   "$schema": "./catalogue.schema.json",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T22:16:22.624Z",
+  "updatedAt": "2026-12-08T06:43:06.689Z",
   "models": [
     {
       "id": "flash-next",
@@ -2544,7 +2544,8 @@
               "dest": "Bonsai-2.5-27B-Uncensored/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf"
             }
           ],
-          "notes": "A 27B brain for an NVIDIA graphics card with 6 to 8 GB: about 5.8 GB on the card and 8k of context. It can look at pictures. On a 6 GB card that also drives your screen it does not fit."
+          "notes": "A 27B brain for an NVIDIA graphics card with 6 to 8 GB: about 5.8 GB on the card and 8k of context. It can look at pictures. On a 6 GB card that also drives your screen it does not fit.",
+          "manualOnly": true
         }
       ]
     },
@@ -2834,6 +2835,20 @@
                 ],
                 "files": "the copies YUKI tested on a processor",
                 "fileMatch": "^(Huihui-NeoHorse-1-4B-abliterated-Q4_K|Huihui-Qwen3\\.5-9B-abliterated\\.i1-Q3_K_M|NVIDIA-Nemotron-3\\.5-Bolt-E4B-Uncensored-AD-Q4_K_M/[^/]*-00001-of-00001|LFM3-1\\.7B-Uncensored-AD-Q4_K_M)\\.gguf$",
+                "entriesOnly": true,
+                "prefer": 10
+              },
+              {
+                "id": "gguf-cpu-qwen35",
+                "title": "small brains on the processor",
+                "architectures": [
+                  "qwen35"
+                ],
+                "layouts": [
+                  "dense"
+                ],
+                "files": "the copies YUKI tested on a processor",
+                "fileMatch": "^Qwen3\\.5-4B-Heretic-Q4_K_M\\.gguf$",
                 "entriesOnly": true,
                 "prefer": 10
               }
@@ -3527,6 +3542,273 @@
         "huihui-qwen3-30b-a3b-q4km",
         "huihui-qwen3-30b-a3b-iq3xxs",
         "huihui-qwen3-30b-a3b-q3ks"
+      ]
+    },
+    {
+      "needs": "catalogue-1208",
+      "runtimes": [],
+      "models": [
+        {
+          "id": "ornith-1.5-9b-q6k",
+          "title": "Ornith 1.5 9B uncensored (Q6_K)",
+          "kind": "llm",
+          "roles": [
+            "brain.small"
+          ],
+          "registryId": "ornith-1.5-9b",
+          "runtime": "llama.cpp",
+          "architecture": "qwen35",
+          "minTier": "D",
+          "vramGb": 7.9,
+          "ramGb": 1.6,
+          "rank": 11,
+          "small": true,
+          "shortPrompt": "processor",
+          "tags": [
+            "personal"
+          ],
+          "context": 32768,
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is junafinity's uncensored build of Ornith 1.5 9B by Ornith AI, quantised by mradermacher."
+          },
+          "files": [
+            {
+              "repo": "mradermacher/Ornith-1.5-9B-uncensored-GGUF",
+              "file": "Ornith-1.5-9B-uncensored.Q6_K.gguf",
+              "revision": "6fd9d4f96fc8efe5032032a2635898f744903d01",
+              "sha256": "5d48d49aae8aa7cb415e2cc4989457a094ff5a13bbb425222f1450abcd6cf1b8",
+              "size": 7359259808,
+              "dest": "Ornith-1.5-9B-uncensored/Ornith-1.5-9B-uncensored.Q6_K.gguf"
+            }
+          ],
+          "notes": "A sharper copy of the small brain for an NVIDIA graphics card with 8 to 12 GB: about 7.9 GB on the card at 32k of context. It reads text only.",
+          "manualOnly": true,
+          "dense": {
+            "layers": 32,
+            "layerBytes": 5679564800,
+            "headBytes": 834371584,
+            "embdBytes": 834355200,
+            "kvBytesPerToken": 17408,
+            "recurrentBytesPerSlot": 52690944,
+            "contextLength": 262144
+          }
+        },
+        {
+          "id": "ornith-1.5-9b-q8-0",
+          "title": "Ornith 1.5 9B uncensored (Q8_0)",
+          "kind": "llm",
+          "roles": [
+            "brain.small"
+          ],
+          "registryId": "ornith-1.5-9b",
+          "runtime": "llama.cpp",
+          "architecture": "qwen35",
+          "minTier": "D",
+          "vramGb": 12.5,
+          "ramGb": 1.6,
+          "rank": 11,
+          "small": true,
+          "shortPrompt": "processor",
+          "tags": [
+            "personal"
+          ],
+          "context": 131072,
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is junafinity's uncensored build of Ornith 1.5 9B by Ornith AI, quantised by mradermacher."
+          },
+          "files": [
+            {
+              "repo": "mradermacher/Ornith-1.5-9B-uncensored-GGUF",
+              "file": "Ornith-1.5-9B-uncensored.Q8_0.gguf",
+              "revision": "6fd9d4f96fc8efe5032032a2635898f744903d01",
+              "sha256": "05e0878744b36b7c55385ecb8aaf47bddf0b43f720dbfac5c79e489c02abca8f",
+              "size": 9527501984,
+              "dest": "Ornith-1.5-9B-uncensored/Ornith-1.5-9B-uncensored.Q8_0.gguf"
+            }
+          ],
+          "notes": "The most exact copy of the small brain, for an NVIDIA graphics card with 16 GB: about 12.5 GB on the card at 128k of context. It reads text only.",
+          "manualOnly": true,
+          "dense": {
+            "layers": 32,
+            "layerBytes": 7355140096,
+            "headBytes": 1080705024,
+            "embdBytes": 1080688640,
+            "kvBytesPerToken": 17408,
+            "recurrentBytesPerSlot": 52690944,
+            "contextLength": 262144
+          }
+        },
+        {
+          "id": "qwen3.5-4b-heretic-q4km",
+          "title": "Qwen3.5 4B Heretic uncensored (Q4_K_M)",
+          "kind": "llm",
+          "roles": [
+            "brain.small"
+          ],
+          "registryId": "qwen3.5-4b-heretic",
+          "runtime": "llama.cpp",
+          "architecture": "qwen35",
+          "minTier": "D",
+          "vramGb": 3.4,
+          "ramGb": 3.5,
+          "rank": 10.5,
+          "small": true,
+          "shortPrompt": "processor",
+          "manualOnly": true,
+          "tags": [
+            "personal"
+          ],
+          "context": 16384,
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is darrellbest's uncensored Heretic build of Qwen3.5 4B by Alibaba's Qwen team."
+          },
+          "files": [
+            {
+              "repo": "darrellbest/Qwen3.5-4B-Heretic-GGUF",
+              "file": "Qwen3.5-4B-Heretic-Q4_K_M.gguf",
+              "revision": "ef1937006c2385300da935de7dceeba29bb44e48",
+              "sha256": "7d849ff9c42c861fdca5e212afe6b6433cab6a444b912bd8b698da6541a9bca9",
+              "size": 2783446400,
+              "dest": "Qwen3.5-4B-Heretic/Qwen3.5-4B-Heretic-Q4_K_M.gguf"
+            }
+          ],
+          "notes": "A small brain for a PC with a 4 GB graphics card, or no NVIDIA card and 16 GB of RAM: about 3.4 GB on the card, or 3.5 GB of RAM on the processor. It reads text only.",
+          "dense": {
+            "layers": 33,
+            "layerBytes": 2250995712,
+            "headBytes": 10240,
+            "embdBytes": 521472000,
+            "kvBytesPerToken": 17408,
+            "recurrentBytesPerSlot": 52690944,
+            "contextLength": 262144
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b-atomic-iq4xs",
+          "title": "Qwen4 35B-A3B uncensored (IQ4_XS)",
+          "kind": "llm",
+          "roles": [
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-atomic",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 20,
+          "vramMinGb": 5.5,
+          "ramGb": 18.5,
+          "rank": 33,
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is AtomicChat's uncensored (abliterated) build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+              "file": "Qwen4-35B-A3B-Uncensored-AD-IQ4_XS.gguf",
+              "revision": "cb97aa6be37ff09aab4cbb231e0af001b27f2e98",
+              "sha256": "b67d10ea4ec58280bf634092cd95f41dd3ae76c2cafde725998525240286f30b",
+              "size": 35430220064,
+              "dest": "Qwen4-35B-A3B-Uncensored-AD-IQ4XS/Qwen4-35B-A3B-Uncensored-AD-IQ4_XS.gguf"
+            },
+            {
+              "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-BF16.gguf",
+              "revision": "cb97aa6be37ff09aab4cbb231e0af001b27f2e98",
+              "sha256": "50f12922161be273b5c369663863f9e6f9d64023eaabc367905154fa5a8a7ae1",
+              "size": 902822048,
+              "dest": "Qwen4-35B-A3B-Uncensored-AD-IQ4XS/mmproj-Qwen4-35B-A3B-BF16.gguf"
+            }
+          ],
+          "notes": "AtomicChat's uncensored 35B mixture-of-experts brain (3B active on each word) with vision, in the IQ4_XS size: a second copy of the big local brain, from another maker.",
+          "manualOnly": true,
+          "moe": {
+            "layers": 41,
+            "expertBytes": 19478347776,
+            "gpuBytes": 2600234496,
+            "embdBytes": 540344320,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b-atomic-iq2xs",
+          "title": "Qwen4 35B-A3B uncensored (IQ2_XS)",
+          "kind": "llm",
+          "roles": [
+            "brain.fallback"
+          ],
+          "registryId": "qwen4-35b-a3b-atomic",
+          "runtime": "llama.cpp",
+          "architecture": "qwen4exp",
+          "minTier": "D",
+          "vramGb": 14.5,
+          "vramMinGb": 12,
+          "ramGb": 3,
+          "rank": 10.8,
+          "tags": [
+            "personal"
+          ],
+          "licence": {
+            "id": "apache-2.0",
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercial": "yes",
+            "summary": "Free to use, change and share, commercially too, keeping the licence and notices. This is AtomicChat's uncensored (abliterated) build of Qwen4 35B-A3B."
+          },
+          "files": [
+            {
+              "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+              "file": "Qwen4-35B-A3B-Uncensored-AD-IQ2_XS.gguf",
+              "revision": "cb97aa6be37ff09aab4cbb231e0af001b27f2e98",
+              "sha256": "ba60e8649bc513ef28d8da0b2bd9ed647cfc1dc841cf50ccd442f483f8ea6e54",
+              "size": 24229947680,
+              "dest": "Qwen4-35B-A3B-Uncensored-AD-IQ2XS/Qwen4-35B-A3B-Uncensored-AD-IQ2_XS.gguf"
+            },
+            {
+              "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+              "file": "mmproj-Qwen4-35B-A3B-BF16.gguf",
+              "revision": "cb97aa6be37ff09aab4cbb231e0af001b27f2e98",
+              "sha256": "50f12922161be273b5c369663863f9e6f9d64023eaabc367905154fa5a8a7ae1",
+              "size": 902822048,
+              "dest": "Qwen4-35B-A3B-Uncensored-AD-IQ2XS/mmproj-Qwen4-35B-A3B-BF16.gguf"
+            }
+          ],
+          "notes": "AtomicChat's uncensored 35B mixture-of-experts brain with vision, squeezed to sit whole on a 16 GB graphics card: its big lookup table stays on the SSD. Lower quality than the larger copies.",
+          "manualOnly": true,
+          "moe": {
+            "layers": 41,
+            "expertBytes": 10435428352,
+            "gpuBytes": 1977189888,
+            "embdBytes": 286064640,
+            "kvBytesPerToken": 10880,
+            "recurrentBytesPerSlot": 65863680,
+            "contextLength": 1048576
+          }
+        }
+      ],
+      "retire": [
+        "huihui-neohorse-1-4b-q4k",
+        "huihui-qwen3.5-9b-q3km"
       ]
     }
   ],
